@@ -1,0 +1,14 @@
+ # Archivos de entorno virtual
+*.pyc
+__pycache__/
+venv/
+noticias/ # si tuviste otra carpeta temporal
+
+# Archivos generados por Python
+*.log
+*.sqlite
+*.env
+
+# Carpeta de datos que no quieras subir
+data/raw/
+

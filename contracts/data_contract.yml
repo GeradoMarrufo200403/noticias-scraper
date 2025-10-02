@@ -1,0 +1,43 @@
+fields:
+  - name: id
+    type: string
+    required: true
+    unique: true
+
+  - name: titulo
+    type: string
+    required: true
+    unique: false
+
+  - name: fecha
+    type: string
+    format: "YYYY-MM-DDTHH:MM:SSZ"
+    required: false
+    unique: false
+
+  - name: url
+    type: string
+    required: true
+    unique: true
+    format: "URL"
+
+  - name: fuente
+    type: string
+    required: true
+    unique: false
+
+  - name: autor
+    type: string
+    required: false
+    unique: false
+
+  - name: capturado_ts
+    type: string
+    format: "YYYY-MM-DDTHH:MM:SSZ"
+    required: true
+    unique: false
+
+  - name: snippet
+    type: string
+    required: false
+    unique: false
